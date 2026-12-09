@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta content="IE=Edge,chrome=1" http-equiv="X-UA-Compatible">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport">
     <title><%= page_title %></title>
     <%= csrf_meta_tags %>
     <link href="/favicon.ico" rel="shortcut icon">
@@ -12,7 +12,7 @@
     <%= javascript_include_tag 'libs' %>
     <%= javascript_include_tag 'application' %>
   </head>
-  <body class="<%= get_body_css_class(controller_name) %>">
+  <body class="<%= get_body_css_class(controller_name) %><%= " with-bottom-nav" if current_user && current_organization %>">
     <%= render 'navbar' %>
     <div class="container content">
       <%= render 'application/flash_messages' unless devise_controller? %>
@@ -28,5 +28,6 @@
       </div>
     </div>
     <%= render 'application/footer' %>
+    <%= render 'application/bottom_nav' if current_user && current_organization %>
   </body>
 </html>

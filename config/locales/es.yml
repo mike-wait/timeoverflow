@@ -125,6 +125,11 @@ es:
         one: Miembro
         other: Miembros
   application:
+    bottom_nav:
+      add: Añadir
+      balance: "%{balance}"
+      label: Secciones principales
+      my_account: Mi cuenta
     landing:
       button: Entra
       slogan: Valoramos el tiempo

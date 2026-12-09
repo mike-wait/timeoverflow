@@ -147,6 +147,11 @@ pl:
         many: Członków
         other: Członkowie
   application:
+    bottom_nav:
+      add: Dodaj
+      balance: "%{balance}"
+      label: Główne sekcje
+      my_account: Moje konto
     landing:
       button: Wejdź
       slogan: Doceńmy nasz czas

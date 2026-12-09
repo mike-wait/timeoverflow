@@ -125,6 +125,11 @@ en:
         one: Member
         other: Members
   application:
+    bottom_nav:
+      add: Add
+      balance: "%{balance}"
+      label: Main sections
+      my_account: My account
     landing:
       button: Enter
       slogan: Let's value our time
